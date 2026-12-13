@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090811">
+<meta name="description" content="LUA.VARX — Your Code. Your Control.">
+<title>LUA.VARX — Your Code. Your Control.</title>
+<style>
+:root{color-scheme:dark;--bg:#090811;--panel:#12101d;--line:#29243a;--text:#f5f2ff;--muted:#aaa4bd;--purple:#9b78ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#21163b 0,transparent 34%),var(--bg);color:var(--text);font:16px/1.6 Inter,system-ui,-apple-system,Segoe UI,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1100px,calc(100% - 40px));margin:auto}
+header{height:76px;display:flex;align-items:center;border-bottom:1px solid #ffffff12;background:#090811cc;backdrop-filter:blur(14px);position:sticky;top:0;z-index:5}.nav{display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:850;letter-spacing:.08em;font-size:19px}.brand span{color:var(--purple)}.links{display:flex;gap:26px;color:var(--muted);font-size:14px}.links a:hover{color:white}
+.hero{padding:100px 0 84px;max-width:800px}.eyebrow{color:#c2afff;font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:700}h1{font-size:clamp(42px,8vw,76px);line-height:1.04;letter-spacing:-.055em;margin:18px 0 20px}.shine{background:linear-gradient(100deg,#fff 15%,#c7b6ff 65%,#9874ff);-webkit-background-clip:text;background-clip:text;color:transparent}.lead{color:var(--muted);font-size:18px;max-width:620px;margin:0 0 30px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:10px;border:1px solid var(--line);font-weight:650;font-size:14px;transition:.2s}.primary{background:var(--purple);border-color:var(--purple);color:#100b1d}.primary:hover{background:#b09aff}.secondary:hover{border-color:#8c70d8;background:#ffffff08}
+.section{padding:42px 0 76px}.section-head{margin-bottom:24px}.section-head h2{font-size:26px;letter-spacing:-.03em;margin:0 0 6px}.section-head p{color:var(--muted);margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,#171425,#100e19);border:1px solid var(--line);border-radius:16px;padding:23px;min-height:190px}.icon{width:38px;height:38px;border-radius:11px;background:#9b78ff1b;border:1px solid #9b78ff45;display:grid;place-items:center;color:#c7b6ff;font-size:18px;margin-bottom:18px}.card h3{margin:0 0 7px;font-size:17px}.card p{margin:0;color:var(--muted);font-size:14px}.status{display:inline-flex;align-items:center;gap:8px;color:#c4bdd5;font-size:12px;border:1px solid var(--line);border-radius:99px;padding:6px 10px;margin-top:24px}.dot{width:7px;height:7px;background:#b49aff;border-radius:50%}footer{border-top:1px solid #ffffff12;padding:25px 0;color:#89839b;font-size:13px}.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:700px){.links{gap:14px;font-size:12px}.hero{padding:75px 0 55px}.grid{grid-template-columns:1fr}.card{min-height:0}.brand{font-size:17px}}@media(max-width:420px){.links a:nth-child(2){display:none}.wrap{width:min(100% - 30px,1100px)}}
+</style></head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#">LUA<span>.</span>VARX</a><nav class="links" aria-label="Main navigation"><a href="#tools">Tools</a><a href="#about">About</a><a href="mailto:hello@luavarx.dev">Contact</a></nav></div></header>
+<main>
+<section class="wrap hero"><div class="eyebrow">A Lua-focused workspace</div><h1><span class="shine">Your Code.</span><br>Your Control.</h1><p class="lead">A clean home for Lua scripts, development utilities and project resources. Built to keep your workflow simple and focused.</p><div class="actions"><a class="btn primary" href="#tools">Explore platform</a><a class="btn secondary" href="#about">Learn more</a></div><div class="status"><span class="dot"></span> Platform foundation · In development</div></section>
+<section class="wrap section" id="tools"><div class="section-head"><h2>Platform tools</h2><p>The starting point for the LUA.VARX toolkit.</p></div><div class="grid">
+<article class="card"><div class="icon">⌘</div><h3>Code Workspace</h3><p>A planned space to write, review and organise Lua scripts in one place.</p></article>
+<article class="card"><div class="icon">◇</div><h3>Obfuscation</h3><p>Planned script-obfuscation options to make source code less readable. Not encryption or guaranteed protection.</p></article>
+<article class="card"><div class="icon">▤</div><h3>Project Library</h3><p>A planned library for keeping useful scripts and project resources organised.</p></article>
+</div></section>
+<section class="wrap section" id="about"><div class="section-head"><h2>Built with focus.</h2><p>LUA.VARX is being developed step by step. More tools and features will appear as they are ready.</p></div></section>
+</main><footer><div class="wrap foot"><span>© <span id="year"></span> LUA.VARX</span><span>Your Code. Your Control.</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
